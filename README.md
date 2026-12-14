@@ -10,7 +10,7 @@
 <!-- PROFILE PICTURE — replace with your actual GitHub username -->
 <img src="https://github.com/[yourusername].png" width="100" style="border-radius:50%"/>
 
-# [Your Name]
+# Caleb Matthew A. Daluyen
 
 <!-- Typing animation — edit the 'lines' param to change the phrases -->
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=58A6FF&center=true&vCenter=true&width=435&lines=[CS+Student];[Web+Developer];[Always+Learning])](https://git.io/typing-svg)
@@ -25,12 +25,12 @@
 <!-- ABOUT — Keep it concise. Recruiters skim.           -->
 ## About
 
-Computer Science student at **Angeles University Foundation**, Year [1/2/3/4].
+Computer Science student at **Angeles University Foundation**, Year 1.
 Focused on Software Development.
-I build things that are creative and entertaining.
+I build things that are creative and entertaining, while keeping them unique.
 
 - 📍 Based in Pampanga, Philippines
-- 🏫 Expected graduation: [2030]
+- 🏫 Expected graduation: 2030
 - 💬 Ask me about: Software Development 
 
 ---
